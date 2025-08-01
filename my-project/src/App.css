@@ -1,0 +1,159 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Styling */
+body {
+  background: linear-gradient(135deg, #f3f3f3, #e0e0ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Page Container */
+.page-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Center Text */
+.center-text {
+  text-align: center;
+}
+
+/* Card Style */
+.card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 600px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Buttons */
+.button {
+  background-color: #4e6cff;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #3549d4;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 20px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #f9f9ff;
+  font-size: 15px;
+}
+
+/* Form Label */
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Headers */
+h1, h2, h3 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #4e6cff;
+  padding: 15px 30px;
+  border-radius: 0 0 20px 20px;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Admin Dashboard */
+.admin-dashboard {
+  background: linear-gradient(to right, #ffe259, #ffa751);
+  padding: 30px;
+  border-radius: 15px;
+  margin: 20px auto;
+}
+
+/* Student Dashboard */
+.student-dashboard {
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+  padding: 30px;
+  border-radius: 15px;
+  margin: 20px auto;
+}
+
+/* Auth Forms */
+.auth-form {
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  padding: 40px;
+  border-radius: 25px;
+}
+
+/* Quiz Container */
+.quiz-container {
+  background: linear-gradient(to right, #e0c3fc, #8ec5fc);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+/* Results Card */
+.results-card {
+  background: linear-gradient(to right, #fddb92, #d1fdff);
+  padding: 25px;
+  border-radius: 20px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #888;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+  }
+
+  .button {
+    width: 100%;
+  }
+}
